@@ -1,0 +1,18 @@
+# Compiled Java / NetBeans artifacts
+build/
+dist/
+classes/
+empty/
+generated-sources/
+nbproject/private/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
